@@ -6,7 +6,7 @@ This project is intended for a few different audiences;
 - Modlet developers who would like to be able to validate their XML files against a chosen game directory.
 
 ## Installation
-- Download and run [the installer](https://gitlab.com/dyoung522/7d2d-modlet-manager/blob/master/dist/7%20Days%20to%20Die%20Modlet%20Manager%20Setup%200.1.1.exe)
+- Download and run the installer (coming soon!)
 - Run the app from wherever you normally run windows applications (i.e. the Start menu)
 
 ## Usage
