@@ -1,4 +1,4 @@
-# Welcome to the 7 Days to Die Modlet Manager Wiki
+# Welcome to the 7 Days to Die Modlet Manager
 
 This project is intended for a few different audiences;
 - Casual users who do not wish to have multiple game installation folders, but would like the ability to enable/disable installed modlets as required.
